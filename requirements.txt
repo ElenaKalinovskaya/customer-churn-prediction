@@ -1,0 +1,10 @@
+Python
+Pandas
+NumPy
+Scikit-learn
+CatBoost
+Matplotlib
+Seaborn
+Phik
+Sqlalchemy
+Torch
